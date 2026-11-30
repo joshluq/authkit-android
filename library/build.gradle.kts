@@ -20,8 +20,8 @@ configure<LibraryExtension> {
 }
 
 dependencies {
-    implementation("es.joshluq.kit:foundationkit:2.0.0")
-    api("es.joshluq.kit:encryptionkit:1.5.0")
+    implementation("es.joshluq.kit:foundationkit:2.1.0")
+    api("es.joshluq.kit:encryptionkit:1.6.1")
     implementation(libs.androidx.datastore.preferences)
     implementation(libs.kotlinx.serialization.json)
 
