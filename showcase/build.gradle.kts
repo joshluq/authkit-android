@@ -21,7 +21,7 @@ configure<ApplicationExtension> {
 
 dependencies {
     implementation(project(":authkit"))
-    implementation("es.joshluq.kit:foundationkit:2.0.0")
+    implementation("es.joshluq.kit:foundationkit:2.1.0")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.biometric:biometric:1.1.0")
 }
